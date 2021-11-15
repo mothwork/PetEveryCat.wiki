@@ -53,7 +53,7 @@ This page displays a list of all the users authenticated with the page.
 ## `users/:id`
 This page displays all of the information about a specific user.
 * `GET /cats/:id`
-* `GET /catlist/:id`
+* `GET /catlists/:id`
 
 ## `/reviews`
 This page shows a list of recent reviews from the user.
