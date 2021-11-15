@@ -35,7 +35,7 @@ This page displays all the cats that a specific user has created.
 ## `/cats`
 This page displays a list of all the cats, ordered by date added and redirects the user to the login page if they're not logged in.
 * `GET /cats`
-* `GET /cat/:id`
+* `GET /cats/:id`
 * `POST /cats`
 
 ## `/cats/:id`
