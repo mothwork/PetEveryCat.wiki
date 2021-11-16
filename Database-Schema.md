@@ -18,9 +18,9 @@
 | breed       | string    | not null              |
 | size        | string    | not null              |
 | friendly    | boolean   | not null              |
-| coat        | text      | not null              |
+| coat        | string    | not null              |
 | userId      | int       | not null, foreign key |
-| imgUrl      | string    |                       |
+| imgUrl      | text      |                       |
 
 * `userId` references `users` table
 
