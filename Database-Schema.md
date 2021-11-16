@@ -38,6 +38,7 @@
 
 | Column name | Data Type | Details               |
 |-------------|-----------|-----------------------|
+| id          | int       | not null, primary key |
 | catId       | int       | not null, foreign key |
 | catListId   | int       | not null, foreign key |
 
