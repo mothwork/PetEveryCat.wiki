@@ -20,6 +20,7 @@
 | friendly    | boolean   | not null              |
 | coat        | text      | not null              |
 | userId      | int       | not null, foreign key |
+| imgUrl      | string    |                       |
 
 * `userId` references `users` table
 
