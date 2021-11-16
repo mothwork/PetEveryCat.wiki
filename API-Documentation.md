@@ -4,7 +4,7 @@
   * When a logged in user clicks a cat status button, a dropdown appears to change the cats' status to "Want to pet", "Pet", or "Currently Petting"
     * `PUT/PATCH /cats/:id(\\d+)`
   * A logged in user may delete a cat they created
-    * `DELETE`
+    * `DELETE /cats/:id(\\d+)`
 ## CatsLists
   * A logged in user can create a cat list
     * `POST`
