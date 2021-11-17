@@ -9,14 +9,14 @@
   * A logged in user can create a cat list
     * `POST /user/id/catslists`
   * A logged in user can edit their cat lists they created
-    * `PUT/PATCH catslists/id`
+    * `PUT/PATCH /catslists/id`
   * A logged in user can delete a cat list they created
-    * `DELETE catslists/id`
+    * `DELETE /catslists/id`
 ## Reviews
   * A logged in user may delete their review on a cat
-    * `DELETE reviews/id`
+    * `DELETE /reviews/id`
   * Bonus:
     * A logged in user may create a review on a cat
-      * `POST cats/id/reviews`
+      * `POST /cats/id/reviews`
     * A logged in user may edit a review on a cat 
-      * `PUT/PATCH reviews/id` 
+      * `PUT/PATCH /reviews/id` 
