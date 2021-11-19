@@ -2,9 +2,9 @@
 
 ## Cats
   * When a logged in user clicks a cat status button, a dropdown appears to change the cats' status to "Want to pet", "Pet", or "Currently Petting"
-    * `PUT/PATCH /cats/:id(\\d+)`
+    * `PUT/PATCH /cats/:id`
   * A logged in user may delete a cat they created
-    * `DELETE /users/:id(\\d+)/cats`
+    * `DELETE /users/:id/cats`
 ## CatsLists
   * A logged in user can create a cat list
     * `POST /catlists`
@@ -17,6 +17,6 @@
     * `DELETE /users/reviews/:id`
   * Bonus:
     * A logged in user may create a review on a cat
-      * `POST /cats/id/reviews/new`
+      * `POST /cats/:id/reviews/new`
     * A logged in user may edit a review on a cat 
-      * `PUT/PATCH /reviews/id/edit` 
+      * `PUT/PATCH /reviews/:id/edit` 
